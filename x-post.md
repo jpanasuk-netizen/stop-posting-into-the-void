@@ -6,4 +6,4 @@ Log it. Turn the best one into a checklist.
 
 10 slides:
 
-[jeremy will paste live link here]
+https://jpanasuk-netizen.github.io/stop-posting-into-the-void/
